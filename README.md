@@ -7,7 +7,7 @@ Equipo:
 Pol Codina (Responsable tecnico), 
 Gerard Segura (Responsable de documentacion), 
 Enoch Cervera (Scrum master)
- A
+
  
 Ciclo formativo:
 DAM1
